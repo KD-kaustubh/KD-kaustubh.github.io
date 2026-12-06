@@ -6,7 +6,7 @@
 <title>Kaustubh Dwivedi, software engineer</title>
 <meta name="description" content="Kaustubh Dwivedi builds full-stack apps, LLM agents grounded in real data, and developer tools. IIT Madras BS, software engineering intern at the Sudha Gopalakrishnan Brain Centre.">
 <meta property="og:title" content="Kaustubh Dwivedi, software engineer">
-<meta property="og:description" content="Full-stack apps, LLM agents grounded in real data, and developer tools. Twenty projects, eight of them live.">
+<meta property="og:description" content="Full-stack apps, LLM agents grounded in real data, and developer tools. Twenty-one projects, eight of them live.">
 <meta property="og:image" content="https://kd-kaustubh.github.io/assets/shots/pg-manager.webp">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -309,7 +309,7 @@ h3 { font-size:clamp(28px,2.6vw,36px) }
   <section class="sec" id="projects" aria-labelledby="map-h">
     <div class="sec-head">
       <h2 id="map-h">Everything I've built, plotted</h2>
-      <p>Twenty projects, placed by how far each got toward real users and whether it is a product or a data and modelling project. Hover or tab to a point to read about it; select it to jump to the details.</p>
+      <p>Twenty-one projects, placed by how far each got toward real users and whether it is a product or a data and modelling project. Hover or tab to a point to read about it; select it to jump to the details.</p>
     </div>
     <div class="chart" id="chart">
       <svg id="plot" viewBox="0 0 1000 500" role="group" aria-label="Projects plotted from notebook experiments to live apps, and from data and models to products">
@@ -334,7 +334,7 @@ h3 { font-size:clamp(28px,2.6vw,36px) }
   <section class="sec" id="work" aria-labelledby="work-h">
     <div class="sec-head">
       <h2 id="work-h">Selected work</h2>
-      <p>Seven builds across full-stack, AI and developer tooling. Live projects show real screens; private ones show interface mockups with sample data.</p>
+      <p>Eight builds across full-stack, AI and developer tooling. Live projects show real screens; private ones show interface mockups with sample data.</p>
     </div>
 
     <article class="work" id="p-pg">
@@ -351,7 +351,21 @@ h3 { font-size:clamp(28px,2.6vw,36px) }
       </div>
     </article>
 
-    <article class="work flip" id="p-analyst">
+    <article class="work flip" id="p-plumbline">
+      <div class="copy">
+        <p class="kind">AI, vision, MCP</p>
+        <h3>Plumbline</h3>
+        <p>A verification agent for construction and data-centre deliveries, built for the Kaya AI Grand Challenge 2026. A vision model reads equipment nameplates, packing slips and room signs into a fixed schema, then deterministic rules check each reading against purchase orders, submittals and the equipment schedule, so the model never decides a match. A delivery ledger totals split shipments per order line, and anything under 0.75 confidence goes to a person. It runs as an MCP server and as a phone web app.</p>
+        <div class="tags"><span>Python</span><span>Vision LLMs</span><span>MCP</span><span>SQLite</span><span>React + TypeScript</span><span>34/35 held-out eval</span></div>
+        <div class="links"><a class="link" href="https://github.com/KD-kaustubh/plumbline" target="_blank" rel="noopener">Code on GitHub</a></div>
+      </div>
+      <div class="frame">
+        <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Plumbline, site dashboard<em>Demo data</em></div>
+        <div class="frame-shot zoom"><img src="assets/shots/plumbline.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Plumbline dashboard: today's inspections, open holds, items waiting for review, and a wrong-room hold that cites the purchase order line"></div>
+      </div>
+    </article>
+
+    <article class="work" id="p-analyst">
       <div class="copy">
         <p class="kind">AI, data, full-stack</p>
         <h3>AI Data Analyst Agent</h3>
@@ -365,13 +379,13 @@ h3 { font-size:clamp(28px,2.6vw,36px) }
       </div>
     </article>
 
-    <article class="work" id="p-exam">
+    <article class="work flip" id="p-exam">
       <div class="copy">
-        <p class="kind">Full-stack, backend<span class="private">Private repo</span></p>
+        <p class="kind">Full-stack, backend</p>
         <h3>Examination Management Portal</h3>
         <p>A role-based portal for slot-based exams like vivas and practicals. Admins set up exams and weighted rubrics, examiners publish slots and evaluate, and students book slots and see their results. Version 2 is a Vue 3 single-page app on a Flask JWT API, with Redis caching and Celery jobs for reminders, reports and CSV exports.</p>
         <div class="tags"><span>Flask</span><span>Vue 3</span><span>JWT</span><span>SQLAlchemy</span><span>Redis</span><span>Celery</span><span>pytest</span></div>
-        <div class="links"><a class="link" href="https://github.com/KD-kaustubh/examination-management-portal_v2" target="_blank" rel="noopener">Code on GitHub</a><a class="link" href="mailto:kaustubhdwivedi100@gmail.com?subject=Code%20access%3A%20Examination%20Management%20Portal">Ask for code access</a></div>
+        <div class="links"><a class="link" href="https://github.com/KD-kaustubh/examination-management-portal_v2" target="_blank" rel="noopener">Code on GitHub</a></div>
       </div>
       <div class="frame">
         <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Examiner, evaluate<em>Interface mockup</em></div>
@@ -390,7 +404,7 @@ h3 { font-size:clamp(28px,2.6vw,36px) }
       </div>
     </article>
 
-    <article class="work flip" id="p-devpilot">
+    <article class="work" id="p-devpilot">
       <div class="copy">
         <p class="kind">Developer tools, AI</p>
         <h3>DevPilot MCP</h3>
@@ -414,7 +428,7 @@ h3 { font-size:clamp(28px,2.6vw,36px) }
       </div>
     </article>
 
-    <article class="work" id="p-genops">
+    <article class="work flip" id="p-genops">
       <div class="copy">
         <p class="kind">MLOps, LLMOps, backend<span class="private">Private repo</span></p>
         <h3>GenOps AI</h3>
@@ -449,7 +463,7 @@ h3 { font-size:clamp(28px,2.6vw,36px) }
       </div>
     </article>
 
-    <article class="work flip" id="p-degree">
+    <article class="work" id="p-degree">
       <div class="copy">
         <p class="kind">AI, retrieval</p>
         <h3>IITM BS Degree Assistant</h3>
@@ -463,7 +477,7 @@ h3 { font-size:clamp(28px,2.6vw,36px) }
       </div>
     </article>
 
-    <article class="work" id="p-sales">
+    <article class="work flip" id="p-sales">
       <div class="copy">
         <p class="kind">Data, SQL, analytics</p>
         <h3>Olist Sales Analytics Dashboard</h3>
@@ -577,11 +591,11 @@ h3 { font-size:clamp(28px,2.6vw,36px) }
     <div class="exp">
       <div>
         <h2 id="exp-h">Experience</h2>
-        <p class="facts"><b>8</b> live apps, <b>20</b> projects and <b>640+</b> automated tests so far, plus one production internship.</p>
+        <p class="facts"><b>8</b> live apps, <b>21</b> projects and <b>640+</b> automated tests so far, plus one production internship.</p>
       </div>
       <div>
         <div class="role">
-          <p class="when">Software engineering intern, May to September 2026</p>
+          <p class="when">Software engineering intern, May to October 2026</p>
           <h3>Sudha Gopalakrishnan Brain Centre, IIT Madras</h3>
           <ul>
             <li>Built and integrated full-stack plugins and features for a production research web platform: image visualisation, detection analysis, heatmaps and interactive dataset exploration.</li>
@@ -694,7 +708,8 @@ h3 { font-size:clamp(28px,2.6vw,36px) }
   /* ---------- project map: x = how far toward real users, y = product (1) or data and models (0) */
   var P = [
     ["PG Manager", "web", .86, .95, "Rent, day-based electricity split, deposits and a public booking page.", "p-pg"],
-    ["Exam Portal", "web", .7, .86, "Slot-based vivas: rubrics, bookings and results. Private repo.", "p-exam"],
+    ["Plumbline", "ai", .58, .9, "Vision LLM reads site photos; rules check them against orders.", "p-plumbline"],
+    ["Exam Portal", "web", .7, .86, "Slot-based vivas: rubrics, bookings and results.", "p-exam"],
     ["Quiz Master", "web", .8, .78, "Timed, scheduled quizzes with analytics. Live.", "a-quiz"],
     ["Parking App", "web", .78, .7, "Real-time spots, reservations and billing. Live.", "a-parking"],
     ["Brain Atlas", "web", .9, .63, "139 brain structures to take apart in 3D. Live.", "a-brain"],
