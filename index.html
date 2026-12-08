@@ -339,11 +339,11 @@ h3 { font-size:clamp(28px,2.6vw,36px) }
 
     <article class="work" id="p-pg">
       <div class="copy">
-        <p class="kind">Full-stack, payments</p>
+        <p class="kind">Full-stack, AI, payments</p>
         <h3>PG Manager</h3>
-        <p>Software for running a PG or hostel. Rent and the room's electricity are split by the days each person stayed, tenants pay by UPI through Razorpay, and managers record cash. Move-out works out the deposit refund line by line, and a public page lets new tenants book a visit. A security audit found six issues before launch; all six are fixed and covered by database tests.</p>
-        <div class="tags"><span>Next.js 15</span><span>TypeScript</span><span>Supabase</span><span>PostgreSQL row-level security</span><span>Razorpay</span><span>104 tests</span></div>
-        <div class="links"><a class="link" href="https://github.com/KD-kaustubh/pg-manager" target="_blank" rel="noopener">Code on GitHub</a></div>
+        <p>Software for running a PG or hostel. Rent and the room's electricity are split by the days each person stayed, tenants pay by UPI through Razorpay, and managers record cash. Move-out works out the deposit refund line by line, and a public page lets new tenants book a visit. Each meter reading is checked against the room's own history with a robust z-score, so unusual usage raises an alert that staff confirm or dismiss. Managers can ask questions in plain English; the assistant answers only through read-only tools that respect row-level security. CI runs the unit, database, browser and Docker checks on every push, and the app is live on Vercel and Supabase.</p>
+        <div class="tags"><span>Next.js 15</span><span>TypeScript</span><span>Supabase</span><span>PostgreSQL row-level security</span><span>Razorpay</span><span>LLM tool calling</span><span>Anomaly detection</span><span>GitHub Actions</span><span>Docker</span><span>148 tests</span></div>
+        <div class="links"><a class="link" href="https://pg-manager-pi.vercel.app" target="_blank" rel="noopener">Try it live</a><a class="link" href="https://github.com/KD-kaustubh/pg-manager" target="_blank" rel="noopener">Code on GitHub</a></div>
       </div>
       <div class="frame">
         <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>PG Manager<em>58-second tour, no sound</em></div>
