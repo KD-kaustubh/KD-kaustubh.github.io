@@ -360,8 +360,8 @@ h3 { font-size:clamp(28px,2.6vw,36px) }
         <div class="links"><a class="link" href="https://github.com/KD-kaustubh/plumbline" target="_blank" rel="noopener">Code on GitHub</a></div>
       </div>
       <div class="frame">
-        <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Plumbline, site dashboard<em>Demo data</em></div>
-        <div class="frame-shot zoom"><img src="assets/shots/plumbline.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Plumbline dashboard: today's inspections, open holds, items waiting for review, and a wrong-room hold that cites the purchase order line"></div>
+        <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Plumbline<em>48-second tour, no sound</em></div>
+        <div class="frame-shot"><video data-lazy src="assets/shots/plumbline-demo.mp4" poster="assets/shots/plumbline-poster.webp" width="1280" height="800" muted loop playsinline preload="none" aria-label="Captioned tour of Plumbline: the landing page, the dashboard, a nameplate check that returns a cited HOLD with the evidence highlighted, the inspection history and the site board"></video></div>
       </div>
     </article>
 
@@ -374,8 +374,8 @@ h3 { font-size:clamp(28px,2.6vw,36px) }
         <div class="links"><a class="link" href="https://ai-data-analyst-ui-tfvu.onrender.com" target="_blank" rel="noopener">Try it live</a><a class="link" href="https://github.com/KD-kaustubh/AI-DATA-ANALYST-AGENT" target="_blank" rel="noopener">Code on GitHub</a></div>
       </div>
       <div class="frame">
-        <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>ai-data-analyst-ui.onrender.com<em>Live app</em></div>
-        <div class="frame-shot zoom"><img src="assets/shots/analyst.webp" width="1440" height="900" loading="lazy" decoding="async" alt="The live AI Data Analyst app: dataset upload sidebar and the question workspace"></div>
+        <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>AI Data Analyst<em>42-second tour, no sound</em></div>
+        <div class="frame-shot"><video data-lazy src="assets/shots/analyst-demo.mp4" poster="assets/shots/analyst-poster.webp" width="1280" height="800" muted loop playsinline preload="none" aria-label="Captioned tour of the AI Data Analyst: a CSV is uploaded and profiled, a plain-English question is answered with a chart and the tool call behind it, and a follow-up question keeps the context"></video></div>
       </div>
     </article>
 
@@ -402,18 +402,8 @@ h3 { font-size:clamp(28px,2.6vw,36px) }
         <div class="links"><a class="link" href="https://github.com/KD-kaustubh/devpilot-mcp" target="_blank" rel="noopener">Code on GitHub</a></div>
       </div>
       <div class="frame">
-        <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>DevPilot, tool surface<em>Interface mockup</em></div>
-        <div class="frame-mock">
-              <div class="m-head"><h4>Tools exposed over MCP</h4><span class="pill ok">stdio</span></div>
-              <div class="m-tools">
-                <div class="m-tool"><b>Explore</b><small>List, read and search files; source-only code search.</small><span class="pill">read-only</span></div>
-                <div class="m-tool"><b>Understand</b><small>Languages, structure, manifests, tests and entry points.</small><span class="pill">read-only</span></div>
-                <div class="m-tool"><b>Git &amp; GitHub</b><small>Status, log, diff, branches, issues and PRs.</small><span class="pill">read-only</span></div>
-                <div class="m-tool"><b>Investigate</b><small>Ranked evidence for developer questions.</small><span class="pill">read-only</span></div>
-                <div class="m-tool"><b>Patch</b><small>Apply an explicit diff atomically, and revert it.</small><span class="pill warn">bounded write</span></div>
-                <div class="m-tool"><b>Test</b><small>Detect pytest/unittest and run with a fixed command.</small><span class="pill ok">validation report</span></div>
-              </div>
-            </div>
+        <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>DevPilot Studio<em>86-second tour, no sound</em></div>
+        <div class="frame-shot"><video data-lazy src="assets/shots/devpilot-demo.mp4" poster="assets/shots/devpilot-poster.webp" width="1280" height="800" muted loop playsinline preload="none" aria-label="Captioned tour of DevPilot Studio: chatting with a code repository over MCP, read-only tools, protected secrets, and a patch that runs only after approval and can be undone"></video></div>
       </div>
     </article>
 
@@ -426,29 +416,8 @@ h3 { font-size:clamp(28px,2.6vw,36px) }
         <div class="links"><a class="link" href="mailto:kaustubhdwivedi100@gmail.com?subject=Code%20access%3A%20GenOps%20AI">Ask for code access</a></div>
       </div>
       <div class="frame">
-        <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>GenOps, model registry<em>Interface mockup</em></div>
-        <div class="frame-mock">
-              <div class="m-grid2">
-                <div>
-                  <div class="m-head"><h4>Registered models</h4><span class="pill">MLflow lineage</span></div>
-                  <table class="m-table">
-                    <thead><tr><th>Model</th><th>Stage</th><th>Drift</th></tr></thead>
-                    <tbody>
-                      <tr><td>churn-classifier v3</td><td><span class="pill ok">production</span></td><td><span class="pill ok">stable</span></td></tr>
-                      <tr><td>support-router-llm</td><td><span class="pill ok">production</span></td><td><span class="pill warn">watch</span></td></tr>
-                      <tr><td>demand-forecast v2</td><td><span class="pill">staging</span></td><td><span class="pill ok">stable</span></td></tr>
-                    </tbody>
-                  </table>
-                </div>
-                <div class="ui-card m-cost">
-                  <p class="ui-label">Spend share · by provider</p>
-                  <div class="rub"><span>Provider A</span><span></span><div class="ui-bar"><i style="--w:72%;background:var(--lime)"></i></div></div>
-                  <div class="rub"><span>Provider B</span><span></span><div class="ui-bar"><i style="--w:44%"></i></div></div>
-                  <div class="rub"><span>Self-hosted</span><span></span><div class="ui-bar"><i style="--w:18%"></i></div></div>
-                  <p class="ui-label" style="margin-top:6px">Sample data</p>
-                </div>
-              </div>
-            </div>
+        <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>GenOps AI<em>48-second tour, no sound</em></div>
+        <div class="frame-shot"><video data-lazy src="assets/shots/genops-demo.mp4" poster="assets/shots/genops-poster.webp" width="1280" height="800" muted loop playsinline preload="none" aria-label="Captioned tour of GenOps AI: platform status, alerts with their evidence, the model registry, LLM traffic health, priced spend over time and the command palette"></video></div>
       </div>
     </article>
 
@@ -475,8 +444,8 @@ h3 { font-size:clamp(28px,2.6vw,36px) }
         <div class="links"><a class="link" href="https://sales-analytics-dashboard-fjj4.onrender.com" target="_blank" rel="noopener">Try it live</a><a class="link" href="https://github.com/KD-kaustubh/sales-analytics-dashboard" target="_blank" rel="noopener">Code on GitHub</a></div>
       </div>
       <div class="frame">
-        <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>sales-analytics-dashboard.onrender.com<em>Live app</em></div>
-        <div class="frame-shot"><img src="assets/shots/sales.webp" width="1440" height="900" loading="lazy" decoding="async" alt="The live Olist dashboard: order, revenue and customer totals, a monthly revenue chart and a delivered-orders chart"></div>
+        <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Olist sales dashboard<em>49-second tour, no sound</em></div>
+        <div class="frame-shot"><video data-lazy src="assets/shots/sales-demo.mp4" poster="assets/shots/sales-poster.webp" width="1280" height="800" muted loop playsinline preload="none" aria-label="Captioned tour of the Olist sales dashboard: order and revenue totals, revenue trend, top categories, payment methods, states, delivery times and new customers"></video></div>
       </div>
     </article>
   </section>
